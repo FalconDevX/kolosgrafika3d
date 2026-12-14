@@ -292,6 +292,11 @@ DEF Domek3 Transform {
   children Dom { kolorScian 0.7 0.1 0.2 kolorDachu 0.4 0.3 0.6 }
 }
 
+DEF Domek4 Transform {
+  translation 18 20 -26
+  children Dom { kolorScian 0.6 0.4 0.2 kolorDachu 0.3 0.15 0.05 }
+}
+
 DEF Wagonik Transform {
   translation 7 7.5 12
   children Wagon { kolor 0.9 0.1 0.1 }
